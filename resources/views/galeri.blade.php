@@ -15,28 +15,28 @@
     <!-- poto 1 -->
     <div class="col-6 col-md-4 col-lg-3">
       <a href="./assets/img/foto2.JPG" target="_blank">
-        <img src="./assets/img/foto2.JPG" class="gallery-img" alt="">
+        <img width="100%" src="./assets/img/foto2.JPG" class="gallery-img" alt="">
       </a>
     </div>
 
     <!-- poto 2 -->
     <div class="col-6 col-md-4 col-lg-3">
       <a href="./assets/img/foto1.jpg" target="_blank">
-        <img src="./assets/img/foto1.jpg" class="gallery-img" alt="">
+        <img width="100%" src="./assets/img/foto1.jpg" class="gallery-img" alt="">
       </a>
     </div>
     
     <!-- poto 2 -->
     <div class="col-6 col-md-4 col-lg-3">
       <a href="./assets/img/foto4.jpg" target="_blank">
-        <img src="./assets/img/foto4.jpg" class="gallery-img" alt="">
+        <img width="100%" src="./assets/img/foto4.jpg" class="gallery-img" alt="">
       </a>
     </div>
 
     <!-- poto 2 -->
     <div class="col-6 col-md-4 col-lg-3">
       <a href="./assets/img/foto5.jpg" target="_blank">
-        <img src="./assets/img/foto5.jpg" class="gallery-img" alt="">
+        <img width="100%" src="./assets/img/foto5.jpg" class="gallery-img" alt="">
       </a>
     </div>
 

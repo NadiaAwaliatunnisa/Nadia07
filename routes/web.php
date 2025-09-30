@@ -1,5 +1,6 @@
 <?php
 
+use App\Http\Controllers\BeritaController;
 use Illuminate\Support\Facades\Route;
 
 Route::get('/', function () {
@@ -11,9 +12,11 @@ Route::get('/profil', function () {
 Route::get('/ekstrakurikuler', function () {
     return view('ekstrakurikuler');
 });
-Route::get('/berita', function () {
-    return view('berita');
+Route::get('/Berita', function () {
+    return view('Berita');
 });
 Route::get('/galeri', function () {
     return view('galeri');
 });
+
+route::get('/berita', [BeritaController::class, 'index']);

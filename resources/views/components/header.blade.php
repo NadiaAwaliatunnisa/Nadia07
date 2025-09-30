@@ -30,6 +30,18 @@
     transform: translateY(-5px); /* Kartu naik sedikit */
     box-shadow: 0 10px 20px rgba(0, 0, 0, 0.25); /* Bayangan lebih dalam */
   }
+
+  .gallery-img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  .gallery-img:hover {
+    transform: scale(1.05); /* Membesarkan foto sedikit */
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3); /* Efek bayangan */
+  }
 </style>
 
 </head>
@@ -59,7 +71,7 @@
               <a class="nav-link" href="/galeri">Galeri</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link" href="/berita">Berita</a>
+              <a class="nav-link" href="/Berita">Berita</a>
             </li>
 
         </div>
