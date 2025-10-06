@@ -239,7 +239,7 @@
       
       <!-- Jurusan PPLG -->
       <div class="col-12 col-md-10 col-lg-8">
-        <div class="card mb-3 bg-success-subtle shadow card-hover">
+        <div class="card mb-3 bg-success-subtle card-hover">
           <div class="row g-0 align-items-center">
             <div class="col-4 col-md-2">
               <img src="./assets/img/pplg.png" class="img-fluid rounded-start" alt="Rekayasa Perangkat Lunak">
@@ -256,7 +256,7 @@
 
       <!-- Jurusan TKJ -->
       <div class="col-12 col-md-10 col-lg-8">
-        <div class="card mb-3 bg-primary-subtle shadow card-hover">
+        <div class="card mb-3 bg-primary-subtle card-hover">
           <div class="row g-0 align-items-center">
             <div class="col-4 col-md-2">
               <img src="./assets/img/tjkt.png" class="img-fluid rounded-start" alt="Teknik Komputer & Jaringan Komputer">
@@ -273,7 +273,7 @@
 
       <!-- Jurusan JBSM -->
       <div class="col-12 col-md-10 col-lg-8">
-        <div class="card mb-3 bg-danger-subtle shadow card-hover">
+        <div class="card mb-3 bg-danger-subtle card-hover">
           <div class="row g-0 align-items-center">
             <div class="col-4 col-md-2">
               <img src="./assets/img/tbsm.png" class="img-fluid rounded-start" alt="Teknik & Bisnis Sepeda Motor">
@@ -290,7 +290,7 @@
 
       <!-- Jurusan DKV -->
       <div class="col-12 col-md-10 col-lg-8">
-        <div class="card mb-3 bg-warning-subtle shadow card-hover">
+        <div class="card mb-3 bg-warning-subtle card-hover">
           <div class="row g-0 align-items-center">
             <div class="col-4 col-md-2">
               <img src="./assets/img/dkv.png" class="img-fluid rounded-start" alt="Desain Komunikasi Visual">
@@ -307,7 +307,7 @@
 
       <!-- Jurusan TOI -->
       <div class="col-12 col-md-10 col-lg-8">
-        <div class="card mb-3 bg-dark-subtle shadow card-hover">
+        <div class="card mb-3 bg-dark-subtle card-hover">
           <div class="row g-0 align-items-center">
             <div class="col-4 col-md-2">
               <img src="./assets/img/toi.png" class="img-fluid rounded-start" alt="Teknik Otomasi Industri">

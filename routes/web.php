@@ -12,11 +12,8 @@ Route::get('/profil', function () {
 Route::get('/ekstrakurikuler', function () {
     return view('ekstrakurikuler');
 });
-Route::get('/Berita', function () {
-    return view('Berita');
-});
 Route::get('/galeri', function () {
     return view('galeri');
 });
 
-route::get('/berita', [BeritaController::class, 'index']);
+Route::get('/berita', [BeritaController::class, 'index'])->name('berita.index');

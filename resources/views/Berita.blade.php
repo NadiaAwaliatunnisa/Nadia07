@@ -5,19 +5,21 @@
     <div class="container">
         <h2 class="text-center mb-4">Berita Terbaru</h2>
         <div class="row g-4">
-            @foreach ($berita as $item)
+
+            @foreach ($beritas as $berita)
                 <div class="col-md-4">
                     <div class="card h-100">
-                        <img src="{{ $item->gambar }}" class="card-img-top" alt="Berita 1">
+                        <img src={{ $berita->gambar }} class="card-img-top" alt="Berita 1">
                         <div class="card-body">
-                            <h5 class="card-title">{{ $item->judul }}</h5>
+                            <h5 class="card-title">{{ $berita->judul }}</h5>
                             
-                            <a href="{{ $item->isi }}" class="btn btn-danger">Baca Selengkapnya</a>
+                            <a href={{ $berita->isi }} class="btn btn-danger">Baca Selengkapnya</a>
                         </div>
                     </div>
                 </div>
             @endforeach
-            <div class="col-md-4">
+
+            {{-- <div class="col-md-4">
                 <div class="card h-100">
                     <img src="./assets/img/berita2.jpg" class="card-img-top" alt="Berita 2">
                     <div class="card-body">
@@ -43,7 +45,7 @@
                         <!-- TUTUP SECTION Berita -->
                     </div>
                 </div>
-            </div>
+            </div> --}}
         </div>
     </div>
 </section>

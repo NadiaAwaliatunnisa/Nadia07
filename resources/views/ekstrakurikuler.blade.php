@@ -21,7 +21,7 @@
             </div>
           </div>
         
-          <div class="col-lg-3">
+          {{-- <div class="col-lg-3">
             <div class="card text-center mt-5">
               <div class="card-body bg-danger-subtle shadow">
                 <img class="rounded-circle" width="50%" src="./assets/img/eskul2.jpg" alt="">
@@ -157,7 +157,7 @@
                 <h4>Boxing</h4>
               </div>
             </div>
-          </div>
+          </div> --}}
           
         </div>
         </div>
