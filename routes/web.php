@@ -1,7 +1,10 @@
 <?php
 
 use App\Http\Controllers\BeritaController;
+use App\Http\Controllers\EkstrakurikulerController;
 use Illuminate\Support\Facades\Route;
+
+
 
 Route::get('/', function () {
     return view('index');
@@ -9,11 +12,15 @@ Route::get('/', function () {
 Route::get('/profil', function () {
     return view('profil');
 });
-Route::get('/ekstrakurikuler', function () {
-    return view('ekstrakurikuler');
-});
+// Route::get('/ekstrakurikuler', function () {
+//     return view('ekstrakurikuler');
+// });
 Route::get('/galeri', function () {
     return view('galeri');
 });
 
 Route::get('/berita', [BeritaController::class, 'index'])->name('berita.index');
+
+//Rute Ekskul
+Route::resource('ekskuls', EkstrakurikulerController::class);
+Route::get('/ekstrakurikuler', [EkstrakurikulerController::class, 'ekstrakurikuler'])->name('ekstrakurikuler');

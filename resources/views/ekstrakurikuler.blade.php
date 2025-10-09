@@ -10,18 +10,23 @@
               </div>
             </div>
           </div>
+    
       <div class="container">
         <div class="row justify-content-center">
+          @foreach ($ekskul as $item )
           <div class="col-lg-3">
             <div class="card text-center mt-5">
               <div class="card-body bg-danger-subtle shadow">
-                <img class="rounded-circle" width="50%" src="./assets/img/eskul.jpg" alt="">
-                <h4>English club</h4>
+                {-- gambar --}
+                <img class="rounded-circle mb-3" width="50%" src={{ $item->gambar }} alt="">
+                {-- judul --}
+                <h4>{{ $item->judul }}</h4>
               </div>
             </div>
           </div>
+          @endforeach
         
-          {{-- <div class="col-lg-3">
+          <div class="col-lg-3">
             <div class="card text-center mt-5">
               <div class="card-body bg-danger-subtle shadow">
                 <img class="rounded-circle" width="50%" src="./assets/img/eskul2.jpg" alt="">

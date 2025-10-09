@@ -13,6 +13,8 @@ return new class extends Migration
     {
         Schema::create('ekstrakurikulers', function (Blueprint $table) {
             $table->id();
+            $table->string('gambar')->nullable();
+            $table->string('judul');
             $table->timestamps();
         });
     }
