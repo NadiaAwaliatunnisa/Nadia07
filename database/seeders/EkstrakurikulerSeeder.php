@@ -15,15 +15,15 @@ class EkstrakurikulerSeeder extends Seeder
     {
         $ekstrakurikulerList = [
             [
-                'gambar' => '.assets/img/eskul.jpg',
+                'gambar' => './assets/img/eskul.jpg',
                 'judul' => 'English club'
             ],
             [
-                'gambar' => '.assets/img/eskul2.jpg',
+                'gambar' => './assets/img/eskul2.jpg',
                 'judul' => 'sepakbola'
             ],
             [
-                'gambar' => '.assets/img/eskul3.jpg',
+                'gambar' => './assets/img/eskul3.jpg',
                 'judul' => 'volly'
             ]
         ];
